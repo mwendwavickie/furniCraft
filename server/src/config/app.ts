@@ -1,16 +1,16 @@
 import mongoose from 'mongoose';
-import express, { Application, Request, Response, NextFunction } from 'express';
+import express, {type Application, type Request, type Response, type NextFunction } from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
 import compression from 'compression';
 import morgan from 'morgan';
 import dotenv from 'dotenv';
 
-import productRoutes from '../routes/productRoutes';
-import categoryRoutes from '../routes/categoryRoutes';
-import userRoutes from '../routes/userRoutes';
-import orderRoutes from '../routes/orderRoutes';
-import contactRoutes from '../routes/contactRoutes';
+import productRoutes from '../routes/productRoutes.js';
+import categoryRoutes from '../routes/categoryRoutes.js';
+import userRoutes from '../routes/userRoutes.js';
+import orderRoutes from '../routes/orderRoutes.js';
+import contactRoutes from '../routes/contactRoutes.js';
 
 dotenv.config();
 

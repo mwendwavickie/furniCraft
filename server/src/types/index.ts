@@ -5,10 +5,10 @@ export interface IProduct extends Document {
     _id: Types.ObjectId;
     name: string;
     slug: string;
-    desscription: string;
+    description: string;
     price: number;
     category: Types.ObjectId | ICategory;
-    images: string[];
+    image: string[];
     dimensions: {
         width: number;
         height: number;
@@ -51,7 +51,7 @@ export interface IOrder extends Document {
         price: number;
     }>;
     totalAmount: number;
-    shippingAdress: {
+    shippingAddress: {
         street: string;
         city: string;
         state: string;
@@ -73,6 +73,7 @@ export interface IContact extends Document {
     phone?: string;
     subject: string;
     message: string;
+    status: 'pending' | 'read' | 'replied';
     createdAt: Date;
     updatedAt: Date;
 }

@@ -20,7 +20,7 @@ export class AppError extends Error {
 export const BadRequestError = (message: string = 'Bad request') => 
     new AppError(message, 400);
 
-export const UnathorizedError = (message: string = 'Unauthorized acess') => 
+export const UnauthorizedError = (message: string = 'Unauthorized acess') => 
     new AppError(message,401);
 
 export const ForbiddenError = (message: string = 'Forbidden') => 
